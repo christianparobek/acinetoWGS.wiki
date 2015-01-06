@@ -1,4 +1,10 @@
-It takes a few minutes to get AWS up and running. Per PB's own [SMRT-on-AWS help page](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/%22Installing%22-SMRT-Portal-the-easy-way---Launching-A-SMRT-Portal-AMI), I'm running an m3.2xlarge instance, which has 8 virtual CPUs, 30GB memory, and 2x80GB SSD storage. 
+Useful Links:
+* [HGAP Overview](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP)
+* [HGAP Specifics](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/HGAP-in-SMRT-Analysis)
+* [SMRT on AWS](https://github.com/PacificBiosciences/Bioinformatics-Training/wiki/%22Installing%22-SMRT-Portal-the-easy-way---Launching-A-SMRT-Portal-AMI)
+* [Another User's Blog](https://clydeandforth.wordpress.com/) - describes, among other things, the directory structure necessary to get things up and running.
+
+It takes a few minutes to get AWS up and running. Per PB's instructions, I'm running an m3.2xlarge instance, which has 8 virtual CPUs, 30GB memory, and 2x80GB SSD storage. 
 
 First, load PB run results (in `tar.gz` format) to Amazon S3 storage. I have 5GB for free for a year, and the `tar.gz` results file from a single SMRT cell is at 3.9GB. Hopefully `wgets` to Amazon EC2 don't count as "transfers" because we only get 15GB/mo for free :(
 
