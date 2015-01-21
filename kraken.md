@@ -12,4 +12,5 @@ Get an interactive node (`bsub -q int -Ip /bin/bash`) or submit the following jo
 
     kraken --preload --db /proj/julianog/src/kraken-0.10.4-beta/minikraken_20141208/ --fastq-input --gzip-compressed /path/to/file.fastq.gz > filename.results
 
-Consider writing a `for` loop to perform this analysis on all the files at once with minimal effort.
+Additional notes:
+It is probably only necessary to run the forward reads (i.e. not forward and reverse). Also, consider writing a `for` loop to perform this analysis on all the files at once with minimal effort.
