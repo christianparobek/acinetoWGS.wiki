@@ -10,10 +10,9 @@ First, load PB run results (in `tar.gz` format) to Amazon S3 storage. I have 5GB
 
 To reduce costs, I'm using spot instances. First, scope out the recent price history for the EC2 compute resource I need to use, then place a bid that's a bit more than that. For example, EC2 in Availability Zone `us-east-1a` has been running ~$0.06/hr, so I placed a $0.10/hr max bid. Once I have my instance up and running, log into `bash` shell using `ssh -i SMRTPortal.pem ubuntu@<public dns>`. Also, log into the GUI from my browser using `http://ec2-54-172-191-184.compute-1.amazonaws.com:8080/smrtportal`.
 
-Once logged in, move to the correct folder, `wget` the reads from S3, and untar:
+Once logged in, move to the correct folder, `sftp` the reads from local computer, and untar:
 
     cd /opt/smrtanalysis/userdata/inputs_dropbox
-    wget https://s3.amazonaws.com/acenito-wgs/pacbio_062_A01.tgz
     tar -zxvf pacbio_062_A01.tgz
 
 Next, in the SMRT Analysis browser view under "Import and Manage", add the path to the untarred project and scan for it.
