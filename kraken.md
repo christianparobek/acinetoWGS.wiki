@@ -11,6 +11,8 @@ Once you've done this, to get help with the `kraken` commandline interface, type
 Get an interactive node (`bsub -q int -Ip /bin/bash`) or submit the following job to the `bsub` system:
 
     kraken --preload --db /proj/julianog/src/kraken-0.10.4-beta/minikraken_20141208/ --fastq-input --gzip-compressed /path/to/file.fastq.gz > filename.results
+    ### And this is identical to above but the path name for the fastq files is more explicit
+    kraken --preload --db /proj/julianog/src/kraken-0.10.4-beta/minikraken_20141208/ --fastq-input --gzip-compressed /proj/julianog/sequence_reads/htsf_seq_backups/2014_11_24_Hajime_acineto_illumina/CLIN_A01_TAAGGCG-TAGATCG_L001_R1_001.fastq.gz > A01.kraken
 
 Additional notes:
 It is probably only necessary to run the forward reads (i.e. not forward and reverse). Also, consider writing a `for` loop to perform this analysis on all the files at once with minimal effort.
