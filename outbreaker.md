@@ -1,0 +1,12 @@
+`outbreaker` [Documentation](http://cran.r-project.org/web/packages/outbreaker/outbreaker.pdf)  
+`outbreaker` [Tutorial](https://a4948e14-a-62cb3a1a-s-sites.googlegroups.com/site/therepiproject/outbreaker-intro.pdf?attachauth=ANoY7cq4FB8ojIwxPWn-PY-T2JYjpo8U-HmU7gQoxB-NagMJxmWUk85QhSgnyOEjVqkWwwMntEJQnt3P9wqJvLCwlCrsuuYlIHscbtOQit8WZnI-YFijVPnEDEy7n_02oEZZa3u6-A8a7syUTgNkLJCWTkna2_cEmDReJpBEK3Pu-ZgEIDkN8H8qlcHFSxso0-Hg7E6pLYq29r-78zM-EbHvDAYdzRRYIUp49vjhg20tC4SvW_j5Q3s%3D&attredirects=0)  
+`outbreaker` [CRAN](http://cran.r-project.org/web/packages/outbreaker/index.html)
+
+Want to use `outbreaker` for a Bayesian reconstruction of the outbreak history that integrates dates of sample collection as well as the expected infectious period of an _Acinetobacter_ patient.
+
+We need three data types for this analysis:
+
+1. `.fasta` of all the **good** (n ~ 42) _Acinetobacter_ sequences.
+2. `w` - the distribution of the time it takes one individual to infect others. According to Jombart: Usually the best proxy for it will be the serial interval (time between symptom onsets of successive cases on a transmission chain). Do we need to subset by type?
+3. A vector of dates, in `outbreaker`'s special date format.
+
