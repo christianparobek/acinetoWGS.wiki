@@ -6,7 +6,7 @@ Want to use `outbreaker` for a Bayesian reconstruction of the outbreak history t
 
 We need three data types for this analysis:
 
-1. `.fasta` of all the **good** (n ~ 42) _Acinetobacter_ sequences.
+1. `.fasta` of all the **good** (n ~ 42) _Acinetobacter_ sequences. To get these good ones, we removed the worst-covered 6 samples: A04, A06, A12, A13, A44, A47. These six samples were much lower coverage than the other 42 samples, and all had < 35% of the genome covered to 10x depth.
 2. `w` - the distribution of the time it takes one individual to infect others. According to Jombart: Usually the best proxy for it will be the serial interval (time between symptom onsets of successive cases on a transmission chain). Do we need to subset by type?
 3. A vector of dates, in `outbreaker`'s special date format.
 
