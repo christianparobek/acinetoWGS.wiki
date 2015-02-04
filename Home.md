@@ -5,4 +5,4 @@ This is a logbook/repo of the work I'm doing with Hajime to analyze Acineto WGS 
 * [pacbioHGAP](https://github.com/christianparobek/acinetoWGS/wiki/pacbioHGAP) - We're going to use Amazon AWS because HTSF is too slow.
 * [kraken](https://github.com/christianparobek/acinetoWGS/wiki/kraken) - We want to use `kraken` to confirm the species of our sequenced isolates.
 * [velvet](https://github.com/christianparobek/acinetoWGS/wiki/velvet) - Want to do _de novo_ assembly of the Illumina reads to facilitate MLST and resistance gene calling.
-* [outbreaker](https://github.com/christianparobek/acinetoWGS/wiki/velvet) - Going to use the `R` package `outbreaker` to integrate genotype data along with Acinetobacter clinical parameters / observed case data to reconstruct the outbreak (Bayesian).
+* [outbreaker](https://github.com/christianparobek/acinetoWGS/wiki/outbreaker) - Going to use the `R` package `outbreaker` to integrate genotype data along with Acinetobacter clinical parameters / observed case data to reconstruct the outbreak (Bayesian).
