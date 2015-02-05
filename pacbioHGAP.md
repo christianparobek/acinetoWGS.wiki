@@ -16,3 +16,16 @@ Once logged in, move to the correct folder, `sftp` the reads from local computer
     tar -zxvf pacbio_062_A01.tgz
 
 Next, in the SMRT Analysis browser view under "Import and Manage", add the path to the untarred project and scan for it.
+
+For now (5 Feb 2015), it seems like the following parameters on 2 SMRT Cells (one using P5 and one using P6 chemistry) gives us the best performance: 
+
+* Minimum Seed Length 500
+* Minimum SubRead Length 4000 
+* Genome Size 4M
+* Total Coverage 15
+
+This gives us:
+
+* Number of Contigs: 33
+* Longest Contig: 2069150
+* N50 Contig Length: 524473
