@@ -10,3 +10,4 @@ We need three data types for this analysis:
 2. `w` - the distribution of the time it takes one individual to infect others. According to Jombart: Usually the best proxy for it will be the serial interval (time between symptom onsets of successive cases on a transmission chain). Do we need to subset by type?
 3. A vector of dates, in `outbreaker`'s special date format.
 
+Once we aligned to the HGAP assembly, we are now seeing this problem where the likelihood of the initial tree is 0 when we run `outbreaker()`. Need to figure out why this is happening now but wasn't happening before when we aligned to the Spanish sample. Could it be that some lines in the multifasta are shorter, and this is causing the problem? Doesn't seem like it...
