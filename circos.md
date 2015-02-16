@@ -8,3 +8,5 @@ Change the shebang on `bin/circos` and `bin/gddiag` within the downloaded `circo
 Determine whether all dependencies are installed: `./circos -modules`. Any missing modules can be installed using `sudo cpan Module::Name`.
 
 Next, put the `circos` directory somewhere and add the `bin/` folder to `PATH`.
+
+For now, BLAST our contigs as 
