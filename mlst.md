@@ -1,0 +1,5 @@
+Hajime is running the raw paired-end fastq files through [this](http://cge.cbs.dtu.dk/services/MLST/) website to determine the mlst type for each isolate. In the typing scheme he used there are 7 loci, and not all of these were filled in for every sample just from the fastq reads.
+
+To fill in the spotty information, we decided to snap pictures of the alignments in IGV so that Hajime could look at the alignments and decide (if possible) the sequence type. We tried adjusting the `-A` parameter in `bwa mem` at 1, 2, and 3. Increasing `-A 2` may or may not be better than `-A 1`, but `-A 3` is definitely worse than `-A 2` - no better coverage and messier.
+
+So run `bwa mem` pipeline with `-A 2` setting. Then build a script to make IGV batch files that will snap pictures of each locus. How do we know the "chromosome"/position of each mlst gene? BLAST it, I think.
