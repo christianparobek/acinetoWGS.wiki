@@ -14,5 +14,11 @@ Once we aligned to the HGAP assembly, we are now seeing this problem where the l
 
 #### Transmission Network
 
+
 #### Mutation Rate Analysis
-For mutation rate, we used outbreaker's mu estimates. Initially looked at mu for all 42 good samples analyzed together, but that produced a distinctly trimodal graph, and the mutation rate was about an order of magnitude higher than what has been previously reported. So, I looked at the two main outbreak strains separately (sometimes called "yellow" and "green" because of the pen color I used to circle them on the PCA). When looking at it separately, the mutation rate was in a much more reasonable range
+For mutation rate, we used outbreaker's mu estimates. Initially looked at mu for all 42 good samples analyzed together, but that produced a distinctly trimodal graph, and the mutation rate was about an order of magnitude higher than what has been previously reported. So, I looked at the two main outbreak strains separately (sometimes called "yellow" and "green" because of the pen color I used to circle them on the PCA). When looking at it separately, the mutation rate was in a much more reasonable range, so we're going to go with these estimates.
+
+| Cluster  | Mean Mut Rate /Nuc /Day (/Genome /Yr)  | 95% Conf. Interval                      |
+| :-------:|:--------------------------------------:| :--------------------------------------:|
+| Green    | 6.240e-09 (10.162)                     | 4.395e-09 - 1.502e-08 (7.158 - 24.459)  |
+| Yellow   |  1.664e-08 (27.092)                    | 3.274e-09 - 8.561e-08 (5.332 - 139.410) |
