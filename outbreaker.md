@@ -11,3 +11,8 @@ We need three data types for this analysis:
 3. A vector of dates, in `outbreaker`'s special date format.
 
 Once we aligned to the HGAP assembly, we are now seeing this problem where the likelihood of the initial tree is 0 when we run `outbreaker()`. Need to figure out why this is happening now but wasn't happening before when we aligned to the Spanish sample. Could it be that some lines in the multifasta are shorter, and this is causing the problem? Doesn't seem like it...
+
+#### Transmission Network
+
+#### Mutation Rate Analysis
+For mutation rate, we used outbreaker's mu estimates. Initially looked at mu for all 42 good samples analyzed together, but that produced a distinctly trimodal graph, and the mutation rate was about an order of magnitude higher than what has been previously reported. So, I looked at the two main outbreak strains separately (sometimes called "yellow" and "green" because of the pen color I used to circle them on the PCA). When looking at it separately, the mutation rate was in a much more reasonable range
