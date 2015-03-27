@@ -8,5 +8,6 @@ This is a logbook/repo of the work I'm doing with Hajime to analyze Acineto WGS 
 * [velvet](https://github.com/christianparobek/acinetoWGS/wiki/velvet) - Want to do _de novo_ assembly of the Illumina reads to facilitate MLST and resistance gene calling.
 * [adegenet](https://github.com/christianparobek/acinetoWGS/wiki/adegenet) - Want to do PCA analysis of our samples prior to doing `outbreaker` investigation on the clusters.
 * [outbreaker](https://github.com/christianparobek/acinetoWGS/wiki/outbreaker) - Going to use the `R` package `outbreaker` to integrate genotype data along with Acinetobacter clinical parameters / observed case data to reconstruct the outbreak (Bayesian).
+* [pheatmap](https://github.com/christianparobek/acinetoWGS/wiki/pheatmap) - Want to plot a phylogeny alongside a heatmap of nucleotide differences.
 * [circos](https://github.com/christianparobek/acinetoWGS/wiki/circos) - Want to use to draw synteny maps between our PB sequencing and a reference genome.
 * [mlst](https://github.com/christianparobek/acinetoWGS/wiki/mlst) - Want to determine MLST sequence types for all of the good Acinetobacter samples.
