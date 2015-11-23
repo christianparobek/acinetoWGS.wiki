@@ -12,4 +12,4 @@ This is a logbook/repo of the work I'm doing with Hajime to analyze Acineto WGS 
 * [circos](https://github.com/christianparobek/acinetoWGS/wiki/circos) - Want to use to draw synteny maps between our PB sequencing and a reference genome.
 * [mlst](https://github.com/christianparobek/acinetoWGS/wiki/mlst) - Want to determine MLST sequence types for all of the good Acinetobacter samples.
 * [oxa51](https://github.com/christianparobek/acinetoWGS/wiki/oxa51) - Searching to see whether _oxa51_ is present in our sequences and whether it has the ISAba1 promoter.
-* [Gubbins](https://github.com/christianparobek/acinetoWGS/wiki/gubbins) - Details about how to run `gubbins` on my Juliano Lab desktop, and the results I got. 
+* [gubbins](https://github.com/christianparobek/acinetoWGS/wiki/gubbins) - Details about how to run `gubbins` on my Juliano Lab desktop, and the results I got. 
